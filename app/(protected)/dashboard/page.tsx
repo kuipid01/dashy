@@ -64,6 +64,7 @@ import MonthlyIncomeChart from "../_components/monthly-income-chart";
 import { Order, Product } from "@/constants/types";
 import Dashboardloader from "./comps_personal/dashboard-loader";
 import { imageToRenderImage } from "@/app/utils/get-image";
+import SimpleRive from "@/app/(general)/rive/simple";
 
 interface CustomDotProps extends DotProps {
   index?: number;
@@ -311,7 +312,7 @@ const Page = () => {
   const bestSellers = Array.from(salesMap.values()).sort(
     (a, b) => b.quantity - a.quantity
   );
-  console.log("FORMATTED DATE ", analytics.formattedData);
+  // console.log("FORMATTED DATE ", analytics.formattedData);
   // Loading states
   const isLoading = userLoading || storeLoading || ordersLoading;
 
@@ -347,6 +348,7 @@ const Page = () => {
             text="Export Report"
           />
         </div>
+    
 
         {/* Top Stats Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-4 lg:gap-5">
@@ -540,7 +542,6 @@ const Page = () => {
             />
           </div>
         )}
-
       </div>
 
       {/* Product Modal */}

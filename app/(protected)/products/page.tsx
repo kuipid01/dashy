@@ -98,7 +98,7 @@ const Page = () => {
 
           return (
             <ProductCard
-              storeName={store.store.name.toLowerCase()}
+              storeName={store?.store?.name?.toLowerCase()}
               key={`${product.id}-${product.name}`}
               product={{ ...product, videos }}
               isAdmin={product.store_id === store?.store?.id}

@@ -8,7 +8,7 @@ const settingsList = [
   { link: "Personal Information", active: true },
   // { link: "Billing", active: true },
   { link: "Security", active: true },
-  // { link: "Integrations", active: true },
+  { link: "Integrations", active: true },
   { link: "Store", active: true },
   { link: "Delivery", active: true },
   { link: "Banking", active: true }
@@ -25,7 +25,7 @@ const SettingsSidebar = () => {
 
   return (
     <Suspense fallback={<div>Loading...</div>}>
-      <div className="w-fit sticky top-0 max-w-full overflow-x-auto lg:sticky lg:top-[calc(40px+7vh)] lg:bottom-0 lg:h-[calc(100vh-(7vh+40px))] flex flex-row lg:flex-col gap-4">
+      <div className="w-fit  max-w-full overflow-x-auto h-fit   flex flex-row lg:flex-col gap-4">
         {settingsList.map((link) => (
           <button
             key={link.link}

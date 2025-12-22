@@ -5,13 +5,13 @@ import { api } from "../base";
 
 // Legacy functions - keeping for backward compatibility
 const fetchOrders = async (): Promise<Order[]> => {
-  console.log("here before")
+  // console.log("here before")
   const response = await api.get(`/orders/me`);
   return response.data.data;
 };
 
 const fetchOrdersForStore = async (id: string): Promise<Order[]> => {
-  console.log("here before")
+  // console.log("here before")
   const response = await api.get(`/orders/${id}/store`);
   return response.data.data;
 };

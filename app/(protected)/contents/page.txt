@@ -1,0 +1,16 @@
+/* eslint-disable @typescript-eslint/ban-ts-comment */
+/* eslint-disable @typescript-eslint/no-unused-vars */
+/* eslint-disable @typescript-eslint/no-explicit-any */
+"use client";
+import React, { useEffect, useState } from "react";
+import ContentCorner from "./content-corner/content-corner";
+
+const Page = () => {
+  return (
+    <div className="min-h-screen bgblur rounded-md">
+      <ContentCorner />
+    </div>
+  );
+};
+
+export default Page;

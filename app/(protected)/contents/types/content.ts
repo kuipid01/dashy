@@ -41,6 +41,7 @@ export interface ContentItemPayload {
     clickThroughRate: number;
     engagement: number;
   };
+  productIds?: number[];
 }
 
 export interface ContentStats {

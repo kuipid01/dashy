@@ -4,30 +4,34 @@ import { Toaster } from "sonner";
 import { ReactQueryProviders } from "../(handlers)/provicder";
 import { WebSocketProvider } from "@/components/websocket-provider";
 import { Metadata } from "next";
+import { ToastContainer } from "./_components/taost-container";
+import AddingContent from "./contents/components/adding-content";
 
 export const metadata: Metadata = {
   title: "Kuipid Dashboard",
   description: "Kuipid Dashboard ❤",
   keywords: "Kuipid, dashboard",
   icons: {
-    icon: "/vercel.svg"
+    icon: "/vercel.svg",
   },
   openGraph: {
     title: "Kuipid Dashboard",
     description: "Kuipid Dashboard ❤",
     url: "https://www.Kuipid.com",
     siteName: "Kuipid",
-    type: "website"
-  }
+    type: "website",
+  },
 };
 
 export default function RootLayout({
-  children
+  children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
+      <ToastContainer />
+      <AddingContent />
       <Toaster richColors />
       <body style={{ fontFamily: "MilanesaSerif" }}>
         <div

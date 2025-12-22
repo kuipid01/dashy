@@ -238,3 +238,13 @@ body {
   background-size: 50px 50px, 80px 80px, 60px 60px;
   background-position: 0 0, 20px 20px, 40px 40px;
 }
+
+
+.noscrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.noscrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}

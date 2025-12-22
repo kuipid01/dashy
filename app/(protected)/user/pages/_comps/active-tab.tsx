@@ -4,7 +4,7 @@ import { useSearchParams } from "next/navigation";
 import PersonalInformation from "../personal-information";
 // import Billing from "../billing";
 import Security from "../security";
-// import Integrations from "../integartion";
+ import Integrations from "../integartion";
 import Modifications from "../modifications";
 import StoreDetails from "./store-details";
 import DeliverySettings from "../delivery-settings";
@@ -18,7 +18,7 @@ const ActiveTabContent = () => {
     "Personal Information": <PersonalInformation />,
     // Billing: <Billing />,
     Security: <Security />,
-    // Integrations: <Integrations />,
+    Integrations: <Integrations />,
     Modifications: <Modifications />,
     Store: <StoreDetails />,
     Delivery: <DeliverySettings />,

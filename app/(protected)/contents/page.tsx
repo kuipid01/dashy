@@ -16,6 +16,9 @@ import {
   useUpdateContent,
 } from "@/app/(handlers)/content/content";
 import { toast } from "sonner";
+import TikTokUploader from "./components/simple-tiktok-uplooader";
+import ContentCorner from "./content-corner/content-corner";
+import { AnimatePresence } from "framer-motion";
 
 const Page = () => {
   const [contents, setContents] = useState<ContentItem[]>([]);
@@ -183,7 +186,7 @@ const Page = () => {
   };
 
   return (
-    <div className="min-h-screen bgblur rounded-md">
+    <div className="min-h-screen  rounded-md">
       {/* Header */}
       <header className="bgblur border-b border-gray-200 px-6 py-4">
         <div className="flex items-center justify-between">
@@ -310,15 +313,12 @@ const Page = () => {
       {/* )} */}
 
       {/* Modals */}
-      {isCreateModalOpen && (
-        <CreateContentModal
-          onClose={() => setIsCreateModalOpen(false)}
-          onSave={handleCreateContent}
-          setFormData={setFormData}
-          formData={formData}
-          isPending={isPending}
-        />
-      )}
+
+      <AnimatePresence>
+        {isCreateModalOpen && (
+          <CreateContentModal onClose={() => setIsCreateModalOpen(false)} />
+        )}
+      </AnimatePresence>
 
       {editingContent && (
         <EditContentModal

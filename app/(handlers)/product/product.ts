@@ -14,7 +14,7 @@ const fetchCategories = async (): Promise<string[]> => {
 };
 const fetchTopProducts = async (): Promise<ProductWithSales[]> => {
   const response = await api.get(`/top/products `);
-  console.log("Top Products Response:", response.data);
+  console.log("Top Products Res ponse:", response.data);
   return response.data.products;
 };
 const fetchProduct = async (id: string | number): Promise<Product> => {
