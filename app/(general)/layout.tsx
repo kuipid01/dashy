@@ -5,6 +5,7 @@ import { Toaster } from "sonner"; // Corrected typo
 import { dehydrate, QueryClient } from "@tanstack/react-query";
 import { getDiscoveryContent } from "../(handlers)/content/api";
 import { ReactQueryProviders } from "../(handlers)/provicder";
+import { Analytics } from "@vercel/analytics/next";
 
 // const poiretOne = Poiret_One({
 //   variable: "--font-poiret-one",
@@ -52,6 +53,7 @@ export default async function RootLayout({
         <ReactQueryProviders initialState={dehydratedState}>
           {children}
         </ReactQueryProviders>
+        <Analytics />
       </body>
     </html>
   );
